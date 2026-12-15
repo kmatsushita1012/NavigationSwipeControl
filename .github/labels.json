@@ -1,0 +1,72 @@
+[
+  {
+    "name": "type:Feature",
+    "color": "5319e7",
+    "description": ""
+  },
+  {
+    "name": "type:Fix",
+    "color": "d73a4a",
+    "description": "Something isn't working"
+  },
+  {
+    "name": "type:Refactor",
+    "color": "fbca04",
+    "description": ""
+  },
+  {
+    "name": "type:Maintenance",
+    "color": "F9D0C4",
+    "description": "保守・更新作業"
+  },
+  {
+    "name": "kind:implementation",
+    "color": "0E8A16",
+    "description": "Codexが1 Issue = 1 PRで実装するチケット"
+  },
+  {
+    "name": "kind:epic",
+    "color": "5319E7",
+    "description": "複数の実装チケットを束ねる親Issue（自動実装しない）"
+  },
+  {
+    "name": "kind:manual",
+    "color": "FBCA04",
+    "description": "Codex実装を伴わない手動作業"
+  },
+  {
+    "name": "agent:auto-merge",
+    "color": "1D76DB",
+    "description": "条件を満たす場合のみ自動マージを許可"
+  },
+  {
+    "name": "agent:exclusive",
+    "color": "B60205",
+    "description": "In ProgressからDoneまで他タスクを止める排他実行"
+  },
+  {
+    "name": "agent:manual-review",
+    "color": "D93F0B",
+    "description": "マージ前の人間レビュー・確認を必須とする"
+  },
+  {
+    "name": "P0",
+    "color": "b60205",
+    "description": "最優先"
+  },
+  {
+    "name": "P1",
+    "color": "fbca04",
+    "description": "高優先"
+  },
+  {
+    "name": "P2",
+    "color": "0e8a16",
+    "description": "通常優先"
+  },
+  {
+    "name": "DNM",
+    "color": "f81d02",
+    "description": ""
+  }
+]
